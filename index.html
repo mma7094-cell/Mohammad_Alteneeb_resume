@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Moe Alteneeb</title>
+  <link rel="stylesheet" href="styles.css">
+  <!-- for the pdf button -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</head>
+<body>
+
+  <header>
+    <div class="header-buttons">
+      <button id="theme-toggle" type="button">Dark Mode</button>
+      <button id="download-pdf" type="button">Download PDF</button>
+    </div>
+    <h1>Mohammad Alteneeb</h1>
+    <h2>Cybersecurity student at Penn State</h2>
+    <p class="location">Kuwait &rarr; State College, PA</p>
+  </header>
+
+  <main id="resume">
+
+    <!-- about -->
+    <section class="about-section" id="about">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-content">
+        <div class="profile-pic">MA</div>
+        <div class="about-text">
+          <p>Hi, I'm Mohammad, but everyone calls me Moe. I'm from Kuwait and I study cybersecurity at Penn State.</p>
+          <p>I picked cybersecurity because I want to protect my country. I believe protecting my country today begins behind a screen.</p>
+          <p>My dad studied cybersecurity and works in the Kuwaiti Navy. After I graduate I want to join the navy too, just like him.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- timeline -->
+    <section class="experience-section" id="experience">
+      <h2 class="section-title">Where I Am Going</h2>
+      <ul class="timeline">
+        <li class="job-entry" data-company="Penn State University">
+          <h3>Penn State University</h3>
+          <p class="job-role">B.S. student, Cybersecurity</p>
+          <p class="job-date">Current</p>
+          <p>Some classes I took: English 202C (technical writing), CAS 100 (public speaking), and stats with R.</p>
+        </li>
+        <li class="job-entry" data-company="the Kuwaiti Navy">
+          <h3>Kuwaiti Navy</h3>
+          <p class="job-role">Career goal</p>
+          <p class="job-date">After graduation</p>
+          <p>Use what I learn to help defend Kuwait.</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- skills -->
+    <section class="skills-section" id="skills">
+      <h2 class="section-title">Skills</h2>
+      <div class="skills-grid">
+        <div class="skill">
+          <span class="skill-name">Technical Writing</span>
+          <div class="bar"><div class="bar-fill" data-level="80"></div></div>
+        </div>
+        <div class="skill">
+          <span class="skill-name">Public Speaking</span>
+          <div class="bar"><div class="bar-fill" data-level="70"></div></div>
+        </div>
+        <div class="skill">
+          <span class="skill-name">R / Data Analysis</span>
+          <div class="bar"><div class="bar-fill" data-level="60"></div></div>
+        </div>
+        <div class="skill">
+          <span class="skill-name">HTML and CSS</span>
+          <div class="bar"><div class="bar-fill" data-level="60"></div></div>
+        </div>
+        <div class="skill">
+          <span class="skill-name">JavaScript</span>
+          <div class="bar"><div class="bar-fill" data-level="50"></div></div>
+        </div>
+        <div class="skill">
+          <span class="skill-name">Arabic and English</span>
+          <div class="bar"><div class="bar-fill" data-level="90"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- projects -->
+    <section class="projects-section" id="projects">
+      <h2 class="section-title">Things I Worked On</h2>
+      <div class="project-cards">
+        <div class="card">
+          <h3>Jump-Start Instructions Redesign</h3>
+          <p>Redesigned the jump-start instructions from Car Talk for new drivers. I added color coded cables, a safety warning, and made my own diagram.</p>
+        </div>
+        <div class="card">
+          <h3>3D Printer Technical Description</h3>
+          <p>Wrote a technical description of the Prusa MK4S printer, its main parts and how one print cycle works.</p>
+        </div>
+        <div class="card">
+          <h3>Game Mod Install Guide</h3>
+          <p>Step by step guide for installing a game mod with WinRAR, for people new to PC gaming.</p>
+        </div>
+        <div class="card">
+          <h3>Campus Bus Policy Speech</h3>
+          <p>Speech for CAS 100 about the campus buses. They fill up too fast and there are not enough of them.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- links -->
+    <section class="links-section" id="links">
+      <h2 class="section-title">Links</h2>
+      <div class="links-row">
+        <a class="link-item" href="#" target="_blank" rel="noopener">
+          <span class="circle-image" id="linkedin">in</span>
+          <span>LinkedIn</span>
+        </a>
+        <a class="link-item" href="#" target="_blank" rel="noopener">
+          <span class="circle-image" id="github">GH</span>
+          <span>GitHub</span>
+        </a>
+        <a class="link-item" href="#" target="_blank" rel="noopener">
+          <span class="circle-image" id="portfolio">P</span>
+          <span>Portfolio</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- contact -->
+    <section class="contact-section" id="contact">
+      <h2 class="section-title">Contact Me</h2>
+      <form id="contact-form" novalidate>
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name">
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email">
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4"></textarea>
+
+        <button type="submit">Send</button>
+        <p id="form-error" class="form-error"></p>
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Mohammad Alteneeb</p>
+    <p class="ai-note">Made with help from Claude (AI). See README for citation.</p>
+  </footer>
+
+  <div id="toast" class="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
